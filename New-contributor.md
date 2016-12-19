@@ -25,7 +25,23 @@ There will be a forum available for extended discussions about anything of the p
 
 To keep track of the issues and their status as well as milestones, projects and ongoing work, we use [ZenHub][ZenHub-link]. It is a lightweight Chrome/Firefox extension which adds an additional "Boards" and "Reports" next to "Pull requests" directly on the github-site. The meaning is as follows:
 
+  - _New Issues_: The place for newly created issues. Place to decide what should happen to the issue (wontfix, icebox, work on it etc.)
+  - _Icebox_: Freezed issus and improvements; thins that will probably be worked on, but anytime later.
+  - _Backlog_: The collection of issues that should be worked on.
+  - _Planing_: Before any code is written, the fix/improvement and its implementation should be planned and discussed to fit into the library.
+  - _In Progress_: The issues developers currently work on.
+  - _Review/QA_: If a fix/improvement has been implemented, it will be reviewed by (core-)developers to ensure high code quality.
+  - _Closed_: Once the review is done and automatic tests have accomplished, the contribution will be merged into the developer-branch.
+
 ## Developer guidelines ##
+
+### Git-flow ###
+
+Phynix uses the advanced git-flow feature for its development. The basic structure consists of the following branches:
+
+  - _Master_: The stable branch containing all releases. This is the branch users should look at and download (via PIP). Features in this branch are complete and work flawless. Documentation as well as examples are available.
+  - _Develop_: The develop branch is a stable branch. Everybody should be able to fork from it at any time without facing bugs. Compared to the _Master_, features and implementations can be partial (but working!). Merging into _Develop_ is the point of the workflow where your contribution will be review critically, so be prepared to be rejected and asked for corrections.
+  - _Feature_: Any other branch like feature, issue or your personal (descriptive) favorite name, are intended to be worked on. Those branches are unstable, buggy and incomplete.
 
 ### Style-guide and conventions ###
 
