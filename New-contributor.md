@@ -21,6 +21,10 @@ There is an app available, both for smartphones as well as for Desktops.
 
 There will be a forum available for extended discussions about anything of the package.
 
+### Github issues and project management ###
+
+To keep track of the issues and their status as well as milestones, projects and ongoing work, we use [ZenHub][ZenHub-link]. It is a lightweight Chrome/Firefox extension which adds an additional "Boards" and "Reports" next to "Pull requests" directly on the github-site. The meaning is as follows:
+
 ## Developer guidelines ##
 
 ### Style-guide and conventions ###
@@ -32,3 +36,6 @@ TODO: add guidelines in Wiki
 
 In order to understand the why and where of the package, read the following guide to make your contributions consistent and acceptable. Also make sure to properly document the ideas, traps and dependencies of your contributions later on in the wiki.
 TODO: add internal package structure wiki
+
+
+[ZenHub-link]: https://www.zenhub.com/
