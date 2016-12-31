@@ -12,7 +12,7 @@ Any e-mail sent to first_name.surname@phynix.science will then be redirected to 
 
 ### Slack  ###
 
-Slack is an extended chatroom used in Phynix for communication. An invitation will be sent to you with the creation of your e-mail redirection. 
+Slack is an extended chatroom used in Phynix for communication. An invitation will be sent to you with the creation of your e-mail redirection or you can [directly][phynix-slack] use your @phynix.science address to login.
  
 The chat-rooms name is: _science-phynix_  
 located at: _science-phynix.slack.com_  
@@ -56,3 +56,4 @@ TODO: add internal package structure wiki
 
 
 [ZenHub-link]: https://www.zenhub.com/
+[phynix-slack]: https://phynix-science.slack.com
