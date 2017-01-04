@@ -42,7 +42,7 @@ Phynix uses the advanced git-flow feature for its development. The basic structu
 
   - _Master_: The stable branch containing all releases. This is the branch users should look at and download (via PIP). Features in this branch are complete and work flawless. Documentation as well as examples are available.
   - _Develop_: The develop branch is a stable branch. Everybody should be able to fork from it at any time without facing bugs. Compared to the _Master_, features and implementations can be partial (but working!). Merging into _Develop_ is the point of the workflow where your contribution will be reviewed critically, so be prepared for your code to be rejected until it fulfills the project standards.
-  - _Feature_: Any other branch like feature, issue or your personal (descriptive) favorite name, are intended to be worked on. Those branches are unstable, buggy and incomplete.
+  - _Feature_: Any other branch name like "feature", "issue" or your personal (descriptive) favorite name, are intended to be worked on. Those branches are unstable, buggy and incomplete.
 
 ### Style-guide and conventions ###
 
