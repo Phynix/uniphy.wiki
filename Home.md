@@ -3,4 +3,4 @@
 Want to start contributing to the project? Then read the [introduction for new contributors][new contributor].
 
 
-[new contributor]: New Contributor
+[new contributor]: new-Contributor
