@@ -4,8 +4,8 @@ Want to start contributing to the project? Then read the [introduction for new c
 
 [[Link Text|New contributor]]
 
-[link][dynamic link]
+[hello](wiki/new contibutor)
+
 
 
 [new contributor]: https://github.com/Phynix/uniphy/wiki/New-contributor
-[dynamic link]: # 
