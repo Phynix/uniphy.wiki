@@ -4,7 +4,7 @@ Want to start contributing to the project? Then read the [introduction for new c
 
 [[Link Text|New contributor]]
 
-[hello](wiki/new-contibutor)
+[hello](wiki/New Contibutor)
 
 
 
