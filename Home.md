@@ -8,4 +8,4 @@ Want to start contributing to the project? Then read the [introduction for new c
 
 
 
-[new contributor]: https://github.com/Phynix/uniphy/wiki/New-contributor
+[new contributor]: New-Contributor
